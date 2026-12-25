@@ -1,0 +1,36 @@
+{
+  "name": "apify-douyin-video-scraper-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT-licensed Node.js and Python MCP stdio wrapper for Douyin Video Scraper & Downloader (No Watermark, No Login) on Apify.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "apify-douyin-video-scraper-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "douyin",
+    "douyin-video-scraper",
+    "douyin-downloader",
+    "no-watermark",
+    "video-downloader",
+    "social-media",
+    "apify",
+    "claude",
+    "cursor"
+  ],
+  "author": "benthepythondev00",
+  "homepage": "https://apify.com/benthepythondev/douyin-video-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/apify-douyin-video-scraper-mcp.git"
+  }
+}
